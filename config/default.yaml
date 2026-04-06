@@ -1,0 +1,23 @@
+storage:
+  backend: "file"  # "file" or "redis"
+  file_path: "./checkpoints"
+  redis_url: "redis://localhost:6379/0"
+
+executor:
+  timeout: 120
+  claude_path: "claude"
+  permission_mode: "bypassPermissions"
+
+retry:
+  max_attempts: 3
+  base_delay: 1.0
+  max_delay: 60.0
+  exponential_base: 2
+
+visualization:
+  output_dir: "./workflow_views"
+  refresh_interval: 2
+
+workflow:
+  default_name: "unnamed_workflow"
+  save_interval: 1
